@@ -108,7 +108,7 @@ class HomePage extends StatelessWidget {
             "Select your Astronaut",
             style: TextStyle(color: Colors.white54),
           ),
-          style: TextStyle(color: Colors.white, fontSize: 24),
+          style: TextStyle(color: Colors.white,),
           items: [
             '1',
             '2',
@@ -124,7 +124,7 @@ class HomePage extends StatelessWidget {
             "Select Class",
             style: TextStyle(color: Colors.white54),
           ),
-          style: TextStyle(color: Colors.white, fontSize: 24),
+          style: TextStyle(color: Colors.white, ),
           items: [
             "Economy",
             "Business",
