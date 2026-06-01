@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:gomoon/pages/home.dart';
 
 void main() {
   runApp(App());
@@ -12,9 +13,9 @@ class App extends StatelessWidget {
     return MaterialApp(
       title: "GoMoon",
       theme: ThemeData(
-        scaffoldBackgroundColor: Color.fromARGB(31, 31, 31, 100),
+        scaffoldBackgroundColor: Color.fromARGB(210, 109, 109, 111),
       ),
-      home: Scaffold(),
+      home: HomePage(),
     );
   }
 }
